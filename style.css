@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+body{
+   font-family: "Oswald", sans-serif;
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    margin: 0px;    
+}
+#encabezado-principal{
+    
+    font-family: "Oswald", sans-serif;
+    background-color: rgb(134, 6, 255);
+    color: rgb(253, 252, 253);
+    padding: 20px;
+    text-align: center;
+}
+.seccion-uno{
+    background-color: rgb(14, 14, 14);
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(255, 255, 255);
+
+}
+
+.tarjeta{
+    background-color: blueviolet;
+    padding: 15px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    
+}
+#formulario-contacto input{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+.btn-principal{
+    background-color:   blueviolet;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#pie-pagina{
+    background:blueviolet;
+    color:rgb(255, 255, 255);
+    text-align:center;
+    padding: 15px;
+    margin-top: 30px;
+    
+}
+  
